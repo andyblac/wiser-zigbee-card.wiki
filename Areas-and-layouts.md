@@ -12,6 +12,12 @@ Choose **Network view** in the editor:
 
 These are presentations of the same network. Moving devices or changing the view does not change Zigbee routing.
 
+### Horizontal example
+
+![Horizontal network view with the hub on the left and area-grouped devices on the right](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-horizontal.png)
+
+*Horizontal orientation with area grouping. The map fits the complete network into the available card height.*
+
 ## Group by Home Assistant area
 
 Choose **Group → Area**, or add:
