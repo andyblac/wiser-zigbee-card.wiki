@@ -20,6 +20,12 @@ The toolbar remains available in detailed and map-only views. Hover or focus a b
 
 See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for how saving works in different dashboard modes.
 
+## Map-only view
+
+![Map-only view retaining the network and toolbar while hiding the title, counts and expandable sections](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-map-only.png)
+
+Turn off **Show detailed view** or set `map_only: true` for this compact presentation. The toolbar, area groups and device interactions remain available. Tap a device to open its details in a scrollable overlay.
+
 ## Mouse, touch and keyboard interactions
 
 | Interaction | Result |
