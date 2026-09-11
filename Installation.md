@@ -4,18 +4,18 @@
 
 - A working Home Assistant instance and Wiser integration with your hub configured.
 - The integration must provide the `wiser/hubs` and `wiser/zigbee` WebSocket commands used by the card.
-- Access to dashboard resource configuration and the Home Assistant `www` directory for manual installation.
+- Access to dashboard resource configuration and the Wiser integration’s `frontend` directory.
 
 This card displays the network supplied by the Wiser integration. It does not discover or pair Zigbee devices itself. The visual editor uses native Home Assistant controls.
 
 ## Manual installation
 
 1. Obtain the built `wiser-zigbee-card.js` bundle from the project's [releases](https://github.com/andyblac/wiser-zigbee-card/releases), if available, or build it using the [development guide](https://github.com/andyblac/wiser-zigbee-card/wiki/Development). A local build produces `dist/wiser-zigbee-card.js`.
-2. Copy that file to `/config/www/wiser-zigbee-card.js` in Home Assistant. Create `www` if necessary.
-3. Register `/local/wiser-zigbee-card.js` as a dashboard JavaScript module resource. If resources are managed in YAML, the entry is:
+2. Replace the card bundle at `/homeassistant/custom_components/wiser/frontend/wiser-zigbee-card.js`.
+3. Set the dashboard JavaScript module resource to `/wiser/wiser-zigbee-card.js?v=3.0.0-dev.65`. If resources are managed in YAML, the entry is:
 
    ```yaml
-   url: /local/wiser-zigbee-card.js
+   url: /wiser/wiser-zigbee-card.js?v=3.0.0-dev.65
    type: module
    ```
 
@@ -34,10 +34,10 @@ Product images are embedded in the bundle; no separate image directory or extern
 
 ## Updating
 
-Replace the JavaScript file at the same location. Change the resource's query string to identify the installed build, for example:
+Replace `/homeassistant/custom_components/wiser/frontend/wiser-zigbee-card.js` with the updated bundle. Change the resource's query string to identify the installed build, for example:
 
 ```text
-/local/wiser-zigbee-card.js?v=3.0.0-dev.65
+/wiser/wiser-zigbee-card.js?v=3.0.0-dev.65
 ```
 
 Reload Home Assistant in each browser that uses the dashboard. Keep the existing resource path and card configuration unless you intend to change them. If old controls remain visible, see [Troubleshooting](https://github.com/andyblac/wiser-zigbee-card/wiki/Troubleshooting).
