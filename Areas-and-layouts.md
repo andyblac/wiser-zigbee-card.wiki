@@ -18,6 +18,12 @@ These are presentations of the same network. Moving devices or changing the view
 
 *Horizontal orientation with area grouping. The map fits the complete network into the available card height.*
 
+### Pie example
+
+![Pie network view with area-grouped devices arranged around the Wiser hub](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-pie.png)
+
+*Pie orientation with area grouping, showing devices arranged around the hub while retaining their real Zigbee connections.*
+
 ## Group by Home Assistant area
 
 Choose **Group → Area**, or add:
