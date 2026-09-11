@@ -1,1 +1,32 @@
-Welcome to the wiser-zigbee-card wiki!
+# Wiser Zigbee Card
+
+See how your Wiser devices connect to their hub in Home Assistant. The card displays the network with product images, room labels and real parent/router connections. Tap a device for its Zigbee details, group devices by area, and save an arrangement that suits your dashboard.
+
+This wiki describes the code at **3.0.0-dev.65**. Older builds may have different controls or layout-saving behaviour.
+
+![Wiser Zigbee Card showing a network grouped by Home Assistant area](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-overview.png)
+
+*A real area-grouped network in Home Assistant, with device images and signal-coloured links.*
+
+## Start here
+
+1. [Install the card](https://github.com/andyblac/wiser-zigbee-card/wiki/Installation).
+2. Choose your Wiser hub in the visual editor.
+3. [Configure the view](https://github.com/andyblac/wiser-zigbee-card/wiki/Configuration) and explore the [map controls](https://github.com/andyblac/wiser-zigbee-card/wiki/Using-the-map).
+4. Arrange devices and [save your layout](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts).
+
+## Guides
+
+| Page | What you will find |
+| --- | --- |
+| [Installation](https://github.com/andyblac/wiser-zigbee-card/wiki/Installation) | Requirements, resource setup and upgrades |
+| [Configuration](https://github.com/andyblac/wiser-zigbee-card/wiki/Configuration) | YAML reference and ready-to-use examples |
+| [Using the map](https://github.com/andyblac/wiser-zigbee-card/wiki/Using-the-map) | Toolbar, gestures, device information and signal colours |
+| [Areas and layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Areas-and-layouts) | Orientation, area grouping and map sizing |
+| [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) | Dashboard saves, browser storage and copying YAML |
+| [Troubleshooting](https://github.com/andyblac/wiser-zigbee-card/wiki/Troubleshooting) | Loading, missing details and persistence problems |
+| [Development](https://github.com/andyblac/wiser-zigbee-card/wiki/Development) | Build, tests, demo and documentation maintenance |
+
+The card includes English (US and British), German and French text and follows your Home Assistant profile language. Other languages use US English for card-specific text; native Home Assistant labels follow Home Assistant translations. Device and room names are preserved.
+
+[Source code](https://github.com/andyblac/wiser-zigbee-card) · [Report an issue](https://github.com/andyblac/wiser-zigbee-card/issues)
