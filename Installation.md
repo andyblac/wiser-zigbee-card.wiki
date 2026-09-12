@@ -10,7 +10,7 @@ This card displays the network supplied by the Wiser integration. It does not di
 
 ## Release installation
 
-Release versions of Wiser Zigbee Card are included with the main Wiser Home Assistant integration. Install or update the integration to receive the bundled card; no separate card download or manual bundle replacement is needed.
+Release versions of Wiser Zigbee Card are included with the [wiserHomeAssistantPlatform](https://github.com/asantaga/wiserHomeAssistantPlatform) integration. Install or update the integration to receive the bundled card; no separate card download or manual bundle replacement is needed.
 
 Add **Wiser Zigbee Card** to your dashboard, open the visual editor and select **Wiser Hub**. For manual card configuration:
 
@@ -42,6 +42,6 @@ Product images are embedded in the bundle; no separate image directory or extern
 
 ## Updating
 
-For release versions, update the main Wiser integration.
+For release versions, update the [wiserHomeAssistantPlatform](https://github.com/asantaga/wiserHomeAssistantPlatform) integration.
 
 For development testing, replace the bundle again and change the existing resource’s version query string to match the new build. Reload Home Assistant in each browser that uses the dashboard. Keep the card configuration unless you intend to change it. If old controls remain visible, see [Troubleshooting](https://github.com/andyblac/wiser-zigbee-card/wiki/Troubleshooting).
