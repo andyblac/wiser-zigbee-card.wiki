@@ -6,20 +6,26 @@ From the card repository, with Node.js and npm installed:
 
 ```sh
 npm ci
-npx tsc --noEmit
+npm run typecheck
 npm run rollup
 ```
 
 The output is `dist/wiser-zigbee-card.js`. The rollup script runs the device-image generation step first. `npm run build` also runs the project's `lint` script, which currently invokes Prettier with `--write .` and can modify files.
+
+## Build versions
+
+`npm run build` and `npm run rollup` automatically increment only `-dev.N` build numbers in both package files. `npm start` increments once when starting the watch session. Beta, release candidate and stable versions remain unchanged. Tagged release builds set `WISER_SKIP_VERSION_BUMP=1` to preserve the published version.
+
+Compiled bundles include a `WISER-CARD-VERSION` comment containing the card name and version. The integration uses this marker to update resource URLs without depending on minified variable names or editor text.
+
+For manual development deployment, follow [Testing a development build](https://github.com/andyblac/wiser-zigbee-card/wiki/Installation#testing-a-development-build).
 
 ## Tests
 
 Run the focused regression tests:
 
 ```sh
-for test in tests/*.test.cjs; do
-  node "$test" || exit 1
-done
+npm test
 ```
 
 The suite covers layout, area grouping, device details, editor behaviour, localisation, saving, scrolling, link labels, signal colours and the magnifier. Run relevant tests and TypeScript checks when changing the implementation.
@@ -32,7 +38,7 @@ After building:
 python3 -m http.server 8127 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8127/demo/`. Append `?lang=de` or `?lang=fr` to preview those languages. The demo uses mock network data and helps check layout, local persistence and light/dark colours. Native Home Assistant editor controls and dashboard saves require Home Assistant.
+Open `http://127.0.0.1:8127/demo/`. Append `?lang=de` or `?lang=fr` to preview those languages. Use `?theme_mode=light` or `?theme_mode=dark` to check map appearance, and `?panel=1` for the sidebar host. The demo uses mock network data and helps check layout, local persistence and light/dark colours. Native Home Assistant editor controls and dashboard saves require Home Assistant.
 
 ## Source map
 

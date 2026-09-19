@@ -4,7 +4,7 @@
 
 ![Network toolbar with refresh, fit, zoom, tidy, labels, magnifier, view, copy and save controls](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/toolbar.png)
 
-The toolbar remains available in detailed and map-only views. Hover or focus a button to see its translated label.
+The toolbar remains available in detailed and map-only views. Save layout is the last toolbar button. Hover or focus a button to see its translated label.
 
 | Control | Action |
 | --- | --- |
@@ -15,7 +15,7 @@ The toolbar remains available in detailed and map-only views. Hover or focus a b
 | Link labels | Toggle compact link labels independently of status colours |
 | Show detailed view | Toggle title, counts and expandable sections |
 | Magnifying glass | Toggle a lens over the map |
-| Copy | Copy layout coordinates and view settings as a YAML fragment |
+| Copy / Paste menu | Transfer display settings and map positions between cards and panels |
 | Save layout | Save positions and supported view preferences |
 
 See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for how saving works in different dashboard modes.

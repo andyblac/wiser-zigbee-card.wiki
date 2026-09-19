@@ -10,16 +10,26 @@ When working in the card editor's preview, Save layout sends the positions to th
 
 A save requires the card to be identified uniquely. Use a unique `layout_id` for otherwise identical cards. Unsupported dashboard modes, generated dashboard strategies or failed dashboard writes produce a save error.
 
-## YAML dashboards and manual transfer
+## Sidebar panels
 
-1. Arrange the map and press **Copy** in the toolbar.
+Save layout stores the active hub’s settings and positions in the integration configuration. These settings are shared across browsers and remain separate from dashboard cards. Saving panel settings requires an administrator.
+
+## Copy / Paste between cards and panels
+
+Use the toolbar’s **Copy / Paste from clipboard** menu to transfer display settings and map positions between dashboard cards and sidebar panels. Copy includes the title, theme mode, automatic refresh, detailed view, device-list visibility, link labels, link status, magnifier, orientation, area grouping, map height and node coordinates.
+
+Paste validates and saves the settings to the destination. Its hub, layout identity and dashboard placement stay unchanged. Sidebar panels retain automatic height. Save remains the last toolbar button.
+
+If clipboard reading is blocked, Paste uses the last successful Wiser Copy in the current browser tab session. If no copy is available, a text box opens for manual paste followed by Save. Paste is unavailable in the card editor preview.
+
+## YAML dashboards
+
+1. Arrange the map and choose **Copy** from the toolbar menu.
 2. Open your existing card YAML.
-3. Merge the copied fields into the card, replacing any existing fields with the same names.
-4. Retain the card's `type`, `hub`, title and other configuration, then save or apply the dashboard changes.
+3. Merge the copied fields, replacing existing fields with the same names.
+4. Keep the destination card’s `type` and `hub`, then apply the dashboard changes.
 
-The clipboard contains a **fragment**, not a complete card. It includes `magnifier`, `show_labels`, `map_only`, `orientation`, `group_by` and `layout_data`. It does not contain `type` or `hub`. Do not create duplicate YAML keys when pasting it.
-
-Use the generated coordinates rather than inventing node IDs. Copy works in both detailed and map-only views; there is no separate layout-export section in the current card.
+The clipboard contains a settings fragment, not a complete card. It includes the title and display settings as well as `layout_data`, but omits `type` and `hub`. Avoid duplicate YAML keys. Use the generated coordinates rather than inventing node IDs.
 
 ## Which positions take priority?
 

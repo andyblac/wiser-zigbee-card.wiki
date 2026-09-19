@@ -2,7 +2,7 @@
 
 See how your Wiser devices connect to their hub in Home Assistant. The card displays the network with product images, room labels and real parent/router connections. Tap a device for its Zigbee details, group devices by area, and save an arrangement that suits your dashboard.
 
-This wiki describes the code at **3.0.0-dev.65**. Older builds may have different controls or layout-saving behaviour.
+This wiki describes the code at **3.0.0**. Older builds may have different controls or layout-saving behaviour.
 
 ![Wiser Zigbee Card showing a network grouped by Home Assistant area](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-overview.png)
 
@@ -20,10 +20,11 @@ This wiki describes the code at **3.0.0-dev.65**. Older builds may have differen
 | Page | What you will find |
 | --- | --- |
 | [Installation](https://github.com/andyblac/wiser-zigbee-card/wiki/Installation) | Requirements, resource setup and upgrades |
+| [Sidebar panel](https://github.com/andyblac/wiser-zigbee-card/wiki/Sidebar-panel) | Hub tabs, automatic sizing and panel settings |
 | [Configuration](https://github.com/andyblac/wiser-zigbee-card/wiki/Configuration) | YAML reference and ready-to-use examples |
 | [Using the map](https://github.com/andyblac/wiser-zigbee-card/wiki/Using-the-map) | Toolbar, gestures, device information and signal colours |
 | [Areas and layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Areas-and-layouts) | Orientation, area grouping and map sizing |
-| [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) | Dashboard saves, browser storage and copying YAML |
+| [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) | Dashboard and panel saves, browser storage and Copy/Paste |
 | [Troubleshooting](https://github.com/andyblac/wiser-zigbee-card/wiki/Troubleshooting) | Loading, missing details and persistence problems |
 | [Development](https://github.com/andyblac/wiser-zigbee-card/wiki/Development) | Build, tests, demo and documentation maintenance |
 

@@ -20,6 +20,7 @@ Defaults below apply to a new card without saved browser preferences.
 | `type` | Required | `custom:wiser-zigbee-card` |
 | `hub` | Select in editor | Wiser hub name; one hub per card |
 | `name` | Translated “Zigbee network” | Custom title; `""` hides the title |
+| `theme_mode` | `auto` | `auto` follows Home Assistant; `dark` or `light` overrides the map card’s appearance |
 | `auto_update` | `true` | Refresh when the integration sends a Wiser update event |
 | `orientation` | `vertical` | `vertical`, `horizontal` or `pie` |
 | `group_by` | `none` | `none` or `area` |
@@ -33,6 +34,12 @@ Defaults below apply to a new card without saved browser preferences.
 | `layout_data` | Unset | Saved node coordinates; generate using Copy or Save layout |
 
 The editor's **Show detailed view** switch is the inverse of `map_only`. It is not a separate YAML option. Explicit `show_labels` and `map_only` values override browser-saved preferences.
+
+## Theme mode
+
+Choose **Auto**, **Dark**, or **Light** in the card or panel settings, or set `theme_mode: auto`, `dark`, or `light` in YAML. The selected mode applies to the Zigbee map card. The sidebar header and panel settings dialog keep Home Assistant’s theme. Copy/Paste includes the selected mode.
+
+Panel maps use the available width and height automatically. **Map height** is only available in dashboard card settings. See [Sidebar panel](https://github.com/andyblac/wiser-zigbee-card/wiki/Sidebar-panel).
 
 ## Detailed network grouped by area
 
