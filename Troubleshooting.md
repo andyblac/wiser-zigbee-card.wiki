@@ -2,11 +2,11 @@
 
 ## The card is missing or “Custom element doesn't exist” appears
 
-Confirm the resource is a JavaScript **module**, that its URL is `/wiser/wiser-zigbee-card.js?v=3.0.0-dev.65` (using the installed build’s version), and that the bundle is installed at `/homeassistant/custom_components/wiser/frontend/wiser-zigbee-card.js`. Avoid registering multiple versions of the same bundle. Reload the browser after changing resources. See [Installation](https://github.com/andyblac/wiser-zigbee-card/wiki/Installation).
+Confirm the Wiser integration is loaded and the bundle is installed in its `frontend` directory. The integration registers the card resource and manages its version automatically. Avoid adding duplicate resource entries. Refresh the browser and check Home Assistant’s logs if the card is still unavailable. See [Installation](https://github.com/andyblac/wiser-zigbee-card/wiki/Installation).
 
 ## An update still shows the old interface
 
-Replace the file used by the registered resource and change its version query string. Reload each browser or companion app displaying the dashboard. The editor shows the loaded card version.
+Confirm the new bundle replaced the integration’s `frontend/wiser-zigbee-card.js`. Reload each browser or companion app displaying the dashboard. The editor shows the loaded card version. If it remains stale, reload the Wiser integration or restart Home Assistant, then refresh the browser. There is no need to edit the resource’s version query string manually.
 
 ## No hubs appear, or the network fails to load
 
