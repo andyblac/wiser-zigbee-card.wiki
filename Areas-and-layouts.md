@@ -34,6 +34,8 @@ group_by: area
 
 Grouping uses the matched device's Home Assistant area, or the matched signal entity's area if the device has none. Unassigned or unmatched devices appear in **Unassigned**.
 
+Device labels use the Home Assistant device name. A leading **Wiser** prefix and any repeated area name are removed because the area is already shown by the group. For example, **Wiser Thermostat** appears as **Thermostat** inside its area.
+
 Area groups retain the real parent/router links, including connections between areas. Area icons label groups; they are not additional Zigbee network hops. Icons use the area's configured Home Assistant icon, including custom icon sets, with a floor-plan fallback.
 
 - Drag an area icon to move the group and all its devices together, including hidden devices.
@@ -41,6 +43,8 @@ Area groups retain the real parent/router links, including connections between a
 - Tap an area icon to collapse or expand its devices and their links.
 
 Areas start expanded. Collapsed state survives automatic refresh, and collapsing retains positions and zoom. Tidy preserves manual ordering within each area. Set `group_by: none` to return to an ungrouped map.
+
+In an ungrouped map, a device that is the only device in its area keeps the compact area label. When an area contains multiple devices, each label shows the cleaned Home Assistant device name with the area name underneath. Devices without a matched area use their cleaned device name.
 
 ## Size the map
 

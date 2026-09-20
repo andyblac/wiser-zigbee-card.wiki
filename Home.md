@@ -2,7 +2,7 @@
 
 See how your Wiser devices connect to their hub in Home Assistant. The card displays the network with product images, room labels and real parent/router connections. Tap a device for its Zigbee details, group devices by area, and save an arrangement that suits your dashboard.
 
-This wiki describes the code at **3.0.0**. Older builds may have different controls or layout-saving behaviour.
+This wiki describes the code at **3.0.1**. Older builds may have different controls, labels or layout-saving behaviour.
 
 ![Wiser Zigbee Card showing a network grouped by Home Assistant area](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-overview.png)
 
@@ -28,6 +28,6 @@ This wiki describes the code at **3.0.0**. Older builds may have different contr
 | [Troubleshooting](https://github.com/andyblac/wiser-zigbee-card/wiki/Troubleshooting) | Loading, missing details and persistence problems |
 | [Development](https://github.com/andyblac/wiser-zigbee-card/wiki/Development) | Build, tests, demo and documentation maintenance |
 
-The card includes English (US and British), German and French text and follows your Home Assistant profile language. Other languages use US English for card-specific text; native Home Assistant labels follow Home Assistant translations. Device and room names are preserved.
+The card includes English (US and British), German and French text and follows your Home Assistant profile language. Other languages use US English for card-specific text; native Home Assistant labels follow Home Assistant translations. Map labels use Home Assistant device and area names, removing a leading **Wiser** prefix and redundant area names where appropriate.
 
 [Source code](https://github.com/andyblac/wiser-zigbee-card) · [Report an issue](https://github.com/andyblac/wiser-zigbee-card/issues)
