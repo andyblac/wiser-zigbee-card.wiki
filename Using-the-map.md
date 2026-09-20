@@ -45,6 +45,8 @@ A single tap waits briefly to distinguish it from a double-click. Automatic and 
 
 Available information includes device type, node and parent IDs, connections, channel, signal quality, and device/hub RSSI and LQI. Some values depend on a matching signal entity. The card matches using the hub and Home Assistant device registry, keeping duplicate node IDs on different hubs separate.
 
+Selected-device headings and the expandable devices and connections list use the Home Assistant device name followed by its area in brackets, for example **Thermostat (Office)**. A leading **Wiser** prefix and an area name already included in the device name are removed before the area is appended once.
+
 Missing or disabled signal sensors do not prevent the available network details from appearing. Paired RSSI/LQI values of zero are omitted because they can represent missing reception data; zero LQI with nonzero RSSI remains visible.
 
 In map-only mode, details appear in a scrollable overlay. The selected device moves into view above it without changing zoom. Close the overlay or tap the map to restore the prior view. Dragging dismisses details.
