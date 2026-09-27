@@ -8,13 +8,16 @@ From the card repository, with Node.js and npm installed:
 npm ci
 npm run typecheck
 npm run rollup
+npm run build:dev
 ```
 
 The output is `dist/wiser-zigbee-card.js`. The rollup script runs the device-image generation step first. `npm run build` also runs the project's `lint` script, which currently invokes Prettier with `--write .` and can modify files.
 
 ## Build versions
 
-`npm run build` and `npm run rollup` automatically increment only `-dev.N` build numbers in both package files. `npm start` increments once when starting the watch session. Beta, release candidate and stable versions remain unchanged. Tagged release builds set `WISER_SKIP_VERSION_BUMP=1` to preserve the published version.
+`npm run build` and `npm run rollup` produce the stable or prerelease version configured in `package.json`. `npm run build:dev` creates the next patch development version, such as `3.0.3-dev.1`, without modifying `package.json` or `package-lock.json`. Each successful development build increments the ignored `.dev-build.json` counter; the counter resets to 1 when the release version changes. `npm start` uses the same development counter on each successful watch rebuild.
+
+Every build also writes `dist/build-info.json` with the embedded version and cache-busting dashboard resource URL. Tagged release builds require the GitHub release tag to match the package version exactly.
 
 Compiled bundles include a `WISER-CARD-VERSION` comment containing the card name and version. The integration uses this marker to update resource URLs without depending on minified variable names or editor text.
 
