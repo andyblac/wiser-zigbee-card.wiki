@@ -27,6 +27,7 @@ Defaults below apply to a new card without saved browser preferences.
 | `map_height` | Auto | Omit or use `null` for Auto; a number from 100 to 2000 sets map height in pixels |
 | `map_only` | `false` | Hide title, counts and expandable sections; retain map and toolbar |
 | `show_device_list` | `true` | Show the expandable devices and connections section in detailed view |
+| `show_home_assistant` | `false` | Show Home Assistant above the Wiser hub with a link coloured from the hub's reported Wi-Fi quality |
 | `show_labels` | `false` | Show compact link labels |
 | `link_status` | `links` | Colour `links`, `icons`, `both` or `none` using reported signal categories |
 | `magnifier` | `false` | Enable the mouse/pen magnifying lens |
@@ -34,6 +35,8 @@ Defaults below apply to a new card without saved browser preferences.
 | `layout_data` | Unset | Saved node coordinates; generate using Copy or Save layout |
 
 The editor's **Show detailed view** switch is the inverse of `map_only`. It is not a separate YAML option. Explicit `show_labels` and `map_only` values override browser-saved preferences.
+
+**Show Home Assistant connection** adds Home Assistant as the root of the map and connects it to the Wiser hub. Its colour and optional label use the hub's reported Wi-Fi quality; this is a network/Wi-Fi connection, not Zigbee LQI. Tap either endpoint for the hub's available Wi-Fi RSSI, quality, SSID and IP details.
 
 ## Theme mode
 
