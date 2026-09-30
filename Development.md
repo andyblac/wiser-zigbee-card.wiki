@@ -7,7 +7,6 @@ From the card repository, with Node.js and npm installed:
 ```sh
 npm ci
 npm run typecheck
-npm run rollup
 npm run build:dev
 ```
 
@@ -15,7 +14,15 @@ The output is `dist/wiser-zigbee-card.js`. The rollup script runs the device-ima
 
 ## Build versions
 
-`npm run build` and `npm run rollup` produce the stable or prerelease version configured in `package.json`. `npm run build:dev` creates the next patch development version, such as `3.0.3-dev.1`, without modifying `package.json` or `package-lock.json`. Each successful development build increments the ignored `.dev-build.json` counter; the counter resets to 1 when the release version changes. `npm start` uses the same development counter on each successful watch rebuild.
+Build versions are derived from `package.json`. Successful builds that change the version also update `package.json` and `package-lock.json`; review those changes before committing.
+
+| Command | Version behaviour |
+| --- | --- |
+| `npm run build:dev` / `npm start` | Increment an existing `-dev.N`; from a beta, advance to the next beta’s `-dev.1`; from a stable release, start the next patch’s `-beta.1-dev.1` |
+| `npm run rollup` / `npm run build` | Remove the development suffix to produce the corresponding beta or stable version |
+| `npm run build:release` | Remove beta/development suffixes to produce the final stable version |
+
+For example, `3.0.5-beta.1` becomes `3.0.5-beta.2-dev.1` on a development build, then `3.0.5-beta.2-dev.2` on the next. `npm run rollup` from that development series produces `3.0.5-beta.2`; `npm run build:release` produces `3.0.5`. The old `.dev-build.json` counter is no longer used.
 
 Every build also writes `dist/build-info.json` with the embedded version and cache-busting dashboard resource URL. Tagged release builds require the GitHub release tag to match the package version exactly.
 
@@ -50,6 +57,10 @@ Open `http://127.0.0.1:8127/demo/`. Append `?lang=de` or `?lang=fr` to preview t
 | `src/wiser-zigbee-card.ts` | Rendering, interaction, loading and layout persistence |
 | `src/editor.ts` | Visual editor and defaults |
 | `src/types.ts` | Configuration and network types |
+| `src/wiser-zigbee-panel.js` | Standalone/unified panel host and per-hub settings writes |
+| `src/settings-transfer.ts` | Copy/Paste YAML validation, coordinates and viewport |
+| `src/home-assistant-link.ts` | Optional Home Assistant connection |
+| `scripts/build-version.mjs` | Bundle version markers and package version updates |
 | `src/data/websockets.ts` | Wiser integration requests |
 | `src/layout.ts`, `src/pie-layout.ts` | Network arrangements |
 | `src/areas.ts`, `src/area-graph.ts` | Home Assistant area matching and grouping |

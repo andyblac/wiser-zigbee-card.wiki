@@ -2,7 +2,7 @@
 
 ## Toolbar
 
-![Network toolbar with refresh, fit, zoom, tidy, labels, magnifier, view, copy and save controls](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/toolbar.png)
+![Network toolbar with refresh, fit, zoom, tidy, labels, magnifier, view, copy and save controls](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/toolbar-2026-09-30.png)
 
 The toolbar remains available in detailed and map-only views. Save layout is the last toolbar button. Hover or focus a button to see its translated label.
 
@@ -16,13 +16,13 @@ The toolbar remains available in detailed and map-only views. Save layout is the
 | Show detailed view | Toggle title, counts and expandable sections |
 | Magnifying glass | Toggle a lens over the map |
 | Copy / Paste menu | Transfer display settings and map positions between cards and panels |
-| Save layout | Save positions and supported view preferences |
+| Save layout | Save positions, current zoom/pan and supported view preferences |
 
 See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for how saving works in different dashboard modes.
 
 ## Map-only view
 
-![Map-only view retaining the network and toolbar while hiding the title, counts and expandable sections](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-map-only.png)
+![Map-only view retaining the network and toolbar while hiding the title, counts and expandable sections](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30.png)
 
 Turn off **Show detailed view** or set `map_only: true` for this compact presentation. The toolbar, area groups and device interactions remain available. Tap a device to open its details in a scrollable overlay.
 
@@ -53,7 +53,11 @@ In map-only mode, details appear in a scrollable overlay. The selected device mo
 
 ![Selected device details showing node IDs, channel and signal measurements](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/device-details.png)
 
-*The available rows depend on the integration and matching signal entity.*
+*Earlier-build detail screenshot; current headings use cleaned Home Assistant device names. Available rows depend on the integration and matching signal entity.*
+
+## Home Assistant connection
+
+Enable **Show Home Assistant connection** in settings (`show_home_assistant: true`) to add the Home Assistant node shown in the current screenshot. The hub-to-Home-Assistant link represents the hub’s reported Wi-Fi/network connection, not another Zigbee hop. Tap Home Assistant or the hub for available Wi-Fi RSSI, quality, SSID and IP details.
 
 ## Link labels and colours
 

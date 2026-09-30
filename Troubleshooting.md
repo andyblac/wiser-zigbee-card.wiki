@@ -32,6 +32,18 @@ Press Save layout on an editable storage dashboard, or merge Copy's YAML fragmen
 
 Confirm the dashboard supports editing and the card can be identified uniquely. Give duplicate cards different `layout_id` values. YAML and strategy-generated dashboards cannot be saved by this mechanism; use Copy and update their configuration manually. Browser storage restrictions can also prevent local persistence.
 
+## Zoom or pan resets
+
+Arrange the map, choose the desired zoom and centre, then press Save layout. Current builds save `layout_view` alongside positions; older saved layouts may contain only coordinates. In the editor, also press its Save button. If a saved view feels too close on another screen, use Fit view and save again.
+
+## The magnifier turns off after reopening
+
+This is expected. The magnifier is a runtime toolbar control, and its enabled state is neither saved nor copied. Lens size and magnification remain browser preferences. Remove old `magnifier` YAML entries; current saves strip them automatically.
+
+## The panel looks different or cannot save
+
+Current integrations host Zigbee under the unified Wiser panel. Single-hub installations hide the inner hub tabs. Older integration versions can still show a standalone Wiser Zigbee panel. Saving requires administrator access and compatible integration support for `wiser/panel/configure`; updating only the JavaScript does not add that backend API.
+
 ## The card has the wrong height
 
 Leave Map height empty for Auto and adjust rows in the Sections card's Layout settings. For a fixed map area, use a numeric `map_height` between 100 and 2000. Detailed view adds content outside the map; use `map_only: true` for a compact presentation.

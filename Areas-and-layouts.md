@@ -1,6 +1,6 @@
 # Areas and layouts
 
-![Area groups retain their real connections to the Wiser hub](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-overview.png)
+![Area groups retain their real connections to the Wiser hub](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30.png)
 
 ## Network orientation
 
@@ -16,13 +16,13 @@ These are presentations of the same network. Moving devices or changing the view
 
 ![Horizontal network view with the hub on the left and area-grouped devices on the right](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/horizontal-view.jpg)
 
-*Horizontal orientation with area grouping. The map fits the complete network into the available card height.*
+*Earlier-build screenshot: horizontal orientation with area grouping. The map fits the complete network into the available card height.*
 
 ### Pie example
 
 ![Pie network view with area-grouped devices arranged around the Wiser hub](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/network-pie.png)
 
-*Pie orientation with area grouping, showing devices arranged around the hub while retaining their real Zigbee connections.*
+*Earlier-build screenshot: pie orientation with area grouping, showing devices arranged around the hub while retaining their real Zigbee connections.*
 
 ## Group by Home Assistant area
 
@@ -46,6 +46,10 @@ Areas start expanded. Collapsed state survives automatic refresh, and collapsing
 
 In an ungrouped map, a device that is the only device in its area keeps the compact area label. When an area contains multiple devices, each label shows the cleaned Home Assistant device name with the area name underneath. Devices without a matched area use their cleaned device name.
 
+## Real routing across areas
+
+The current screenshot shows Media Room connected through the Kitchen smart plug. Area membership does not determine the route: devices remain connected to their actual reported parents, even when that connection crosses area boundaries. The optional Home Assistant node sits above the hub and represents its network connection.
+
 ## Size the map
 
 Auto height is enabled when `map_height` is absent, `null` or empty. In a constrained Sections layout, the map fills the available card height; use Home Assistant's Layout settings to adjust rows. Without a constrained height, its natural map height is 340 pixels.
@@ -56,8 +60,8 @@ For a fixed map area:
 map_height: 500
 ```
 
-The accepted range is 100–2000 pixels. This is the map area's height, not necessarily the entire card height. Sizing applies to every orientation and both view modes. Width or height changes refit and centre the map while retaining device positions.
+The accepted range is 100–2000 pixels. This is the map area's height, not necessarily the entire card height. Sizing applies to every orientation and both view modes. A saved viewport restores the map’s centre and zoom after resize; without one, the map refits while retaining device positions. Use Fit view when you want to fit the complete map into the new space.
 
 ## Changing a saved arrangement
 
-Changing hub, orientation or grouping in the visual editor clears the previous embedded coordinates. Browser layouts remain separate for each orientation and grouping. After changing these settings, arrange the view and save again. See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for precedence and cross-browser behaviour.
+Changing hub, orientation, grouping or Show Home Assistant connection in the visual editor clears the previous embedded coordinates and saved viewport. Browser layouts remain separate for each orientation and grouping. After changing these settings, arrange the view and save again. See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for precedence and cross-browser behaviour.
