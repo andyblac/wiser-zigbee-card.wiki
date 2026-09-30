@@ -4,9 +4,9 @@
 
 In the current integration, open **Wiser** in the Home Assistant sidebar and choose **Zigbee** beside **Rooms** and **Schedules**. The integration provides this shared navigation and its settings button. Panel availability is managed by the Wiser integration; replacing the card bundle alone does not add or update the surrounding integration UI.
 
-![Unified Wiser sidebar with Rooms, Schedules and Zigbee tabs](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/wiser-panel-2026-09-30.png)
+![Unified Wiser sidebar with Rooms, Schedules and Zigbee tabs](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/detailed-view-2026-09-30.png)
 
-*Current panel example supplied on 30 September 2026. The map uses map-only mode, area grouping and the optional Home Assistant connection.*
+*Current panel example supplied on 30 September 2026. The map uses detailed view, area grouping and the optional Home Assistant connection. The title, device and connection counts, and expandable devices list are visible.*
 
 ## Hub selection and sizing
 

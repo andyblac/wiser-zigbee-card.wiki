@@ -20,6 +20,12 @@ The toolbar remains available in detailed and map-only views. Save layout is the
 
 See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for how saving works in different dashboard modes.
 
+## Detailed view
+
+![Detailed Zigbee view in the unified Wiser panel, with title, counts and expandable devices list](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/detailed-view-2026-09-30.png)
+
+Enable **Show detailed view** or set `map_only: false` to display the title, device and connection counts, and expandable sections. **All devices & connections** is available when `show_device_list: true`.
+
 ## Map-only view
 
 ![Map-only view retaining the network and toolbar while hiding the title, counts and expandable sections](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30-updated.png)
