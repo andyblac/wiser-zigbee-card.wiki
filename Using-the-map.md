@@ -72,6 +72,6 @@ Colours use Home Assistant theme tokens. `link_status` chooses whether these col
 
 ## Magnifying glass
 
-Enable the lens from the toolbar or with `magnifier: true`. It follows a mouse or pen and includes device images, links, labels and area icons. It hides while dragging or using touch and does not change the map's zoom or positions.
+Toggle the lens from the map toolbar while using the card. It follows a mouse or pen and includes device images, links, labels and area icons. It hides while dragging or using touch and does not change the map's zoom or positions. Its on/off state is not saved.
 
 Long-press or right-click the magnifier button to open its menu, or focus the button and press Arrow Down. Choose 2×, 3× or 4× magnification and a lens size from 100 to 360 pixels. Defaults are 2× and 180 pixels. The browser remembers magnification and lens size.

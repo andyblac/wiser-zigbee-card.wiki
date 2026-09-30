@@ -68,7 +68,6 @@ map_only: true
 orientation: pie
 map_height: 340
 link_status: links
-magnifier: true
 ```
 
 For an automatically sized Sections card, omit `map_height` and set the card's rows using Home Assistant's Layout settings.
