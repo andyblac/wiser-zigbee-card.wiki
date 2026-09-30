@@ -4,9 +4,9 @@ See how your Wiser devices connect to their hub in Home Assistant. The card disp
 
 This wiki documents stable **3.0.4**, reviewed on **30 September 2026**. User guides cover stable releases only; unreleased changes are not included. Older releases may have different controls, labels or layout-saving behaviour.
 
-![Wiser Zigbee Card showing a network grouped by Home Assistant area](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/wiser-panel-2026-09-30.png)
+![Wiser Zigbee Card showing a network grouped by Home Assistant area](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30-updated.png)
 
-*The unified Wiser panel’s Zigbee tab, with area grouping, the optional Home Assistant connection, and a device routed through a smart plug. Screenshot supplied on 30 September 2026.*
+*Map-only dashboard view with area grouping, the optional Home Assistant connection, and a device routed through a smart plug. Screenshot supplied on 30 September 2026.*
 
 ## Start here
 
