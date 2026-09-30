@@ -22,7 +22,7 @@ Build versions are derived from `package.json`. Successful builds that change th
 | `npm run rollup` / `npm run build` | Remove the development suffix to produce the corresponding beta or stable version |
 | `npm run build:release` | Remove beta/development suffixes to produce the final stable version |
 
-For example, `3.0.5-beta.1` becomes `3.0.5-beta.2-dev.1` on a development build, then `3.0.5-beta.2-dev.2` on the next. `npm run rollup` from that development series produces `3.0.5-beta.2`; `npm run build:release` produces `3.0.5`. The old `.dev-build.json` counter is no longer used.
+The old `.dev-build.json` counter is no longer used. These commands describe the contributor workflow; the user guides document stable 3.0.4. Check out the stable release tag when verifying documented behaviour.
 
 Every build also writes `dist/build-info.json` with the embedded version and cache-busting dashboard resource URL. Tagged release builds require the GitHub release tag to match the package version exactly.
 
@@ -58,7 +58,7 @@ Open `http://127.0.0.1:8127/demo/`. Append `?lang=de` or `?lang=fr` to preview t
 | `src/editor.ts` | Visual editor and defaults |
 | `src/types.ts` | Configuration and network types |
 | `src/wiser-zigbee-panel.js` | Standalone/unified panel host and per-hub settings writes |
-| `src/settings-transfer.ts` | Copy/Paste YAML validation, coordinates and viewport |
+| `src/settings-transfer.ts` | Copy/Paste YAML validation and coordinates |
 | `src/home-assistant-link.ts` | Optional Home Assistant connection |
 | `scripts/build-version.mjs` | Bundle version markers and package version updates |
 | `src/data/websockets.ts` | Wiser integration requests |

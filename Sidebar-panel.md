@@ -12,15 +12,15 @@ In the current integration, open **Wiser** in the Home Assistant sidebar and cho
 
 When multiple hubs are available to the Zigbee panel, hub-name tabs select their maps. With one hub, those tabs are hidden. When hosted inside the unified Wiser panel, the card’s own menu, title and settings button are hidden to avoid duplicating the outer controls; the whole inner header is hidden for a single hub.
 
-The map uses the available width and height automatically. Fixed map height is a dashboard-card option only. A saved map centre and zoom are restored when the panel is loaded or resized; without a saved viewport the map fits the available space.
+The map uses the available width and height automatically. Fixed map height is a dashboard-card option only. The map fits the available space when loaded or resized; saved node positions are retained.
 
 ## Panel settings
 
-Use the unified panel’s settings control to access the integration’s settings. Panel writes require an administrator. Zigbee settings, node positions and saved zoom/pan are stored per hub in Home Assistant, separately from dashboard cards, and are shared across browsers.
+Use the unified panel’s settings control to access the integration’s settings. Panel writes require an administrator. Zigbee settings and node positions are stored per hub in Home Assistant, separately from dashboard cards, and are shared across browsers.
 
 Theme mode changes the map card only. The surrounding header and settings dialog retain Home Assistant’s theme. See [Configuration](https://github.com/andyblac/wiser-zigbee-card/wiki/Configuration) for display options.
 
-Use the map toolbar’s **Save layout** after arranging, zooming and panning. Its **Copy / Paste** menu transfers settings and the saved arrangement between panels and dashboard cards; the destination hub remains unchanged. See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts).
+Use the map toolbar’s **Save layout** after arranging devices. Its **Copy / Paste** menu transfers settings and the saved arrangement between panels and dashboard cards; the destination hub remains unchanged. See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts).
 
 ## Older integrations and development
 

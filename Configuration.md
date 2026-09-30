@@ -32,7 +32,7 @@ Defaults below apply to a new card without saved browser preferences.
 | `link_status` | `links` | Colour `links`, `icons`, `both` or `none` using reported signal categories |
 | `layout_id` | Unset | Unique identity for otherwise identical cards on the same dashboard |
 | `layout_data` | Unset | Saved node coordinates; generate using Copy or Save layout |
-| `layout_view` | Unset | Saved map centre (`position.x`, `position.y`) and positive zoom `scale`; generate using Copy or Save layout |
+| `magnifier` | `false` | Enable the mouse/pen magnifying lens |
 
 The editor's **Show detailed view** switch is the inverse of `map_only`. It is not a separate YAML option. Explicit `show_labels` and `map_only` values override browser-saved preferences.
 
@@ -76,10 +76,10 @@ For an automatically sized Sections card, omit `map_height` and set the card's r
 
 Give otherwise identical cards different `layout_id` values, such as `overview` and `room-detail`. Browser layouts are scoped by dashboard path, hub, card name, layout identity, orientation and grouping.
 
-The magnifier is a toolbar-only control. Its enabled state is temporary and is not a YAML/editor setting or part of saved or copied layouts. The browser still remembers lens size and magnification.
+Enable the magnifier in the editor, from the toolbar, or with `magnifier: true`. Save layout retains its enabled state; Copy includes it. The browser remembers lens size and magnification.
 
 ## Legacy configuration
 
-Use `orientation` and `group_by` in current configurations. Legacy `layout_orientation` and `layout_group_by` guards are accepted on input but removed on save; incompatible guarded coordinates are discarded. The removed `show_layout_export` and `magnifier` settings are also stripped on save. Incompatible legacy layout guards clear both coordinates and the saved viewport. Use the toolbar's **Copy** action for layout YAML.
+Use `orientation` and `group_by` in current configurations. Legacy `layout_orientation` and `layout_group_by` guards are accepted on input but removed on save; incompatible guarded coordinates are discarded. The removed `show_layout_export` setting is also stripped on save. Use the toolbar's **Copy** action for layout YAML.
 
 `layout_seed` and `log_seed` remain in the TypeScript interface but are not read by the current card implementation. They are not needed in new configurations.

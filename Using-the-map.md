@@ -16,7 +16,7 @@ The toolbar remains available in detailed and map-only views. Save layout is the
 | Show detailed view | Toggle title, counts and expandable sections |
 | Magnifying glass | Toggle a lens over the map |
 | Copy / Paste menu | Transfer display settings and map positions between cards and panels |
-| Save layout | Save positions, current zoom/pan and supported view preferences |
+| Save layout | Save positions and supported view preferences |
 
 See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for how saving works in different dashboard modes.
 
@@ -76,6 +76,6 @@ Colours use Home Assistant theme tokens. `link_status` chooses whether these col
 
 ## Magnifying glass
 
-Toggle the lens from the map toolbar while using the card. It follows a mouse or pen and includes device images, links, labels and area icons. It hides while dragging or using touch and does not change the map's zoom or positions. Its on/off state is not saved.
+Enable the lens from the map toolbar or editor, or set `magnifier: true`. It follows a mouse or pen and includes device images, links, labels and area icons. It hides while dragging or using touch and does not change the map's zoom or positions. Save layout retains its enabled state, and Copy includes it.
 
 Long-press or right-click the magnifier button to open its menu, or focus the button and press Arrow Down. Choose 2×, 3× or 4× magnification and a lens size from 100 to 360 pixels. Defaults are 2× and 180 pixels. The browser remembers magnification and lens size.

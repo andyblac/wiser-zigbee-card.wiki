@@ -60,8 +60,8 @@ For a fixed map area:
 map_height: 500
 ```
 
-The accepted range is 100–2000 pixels. This is the map area's height, not necessarily the entire card height. Sizing applies to every orientation and both view modes. A saved viewport restores the map’s centre and zoom after resize; without one, the map refits while retaining device positions. Use Fit view when you want to fit the complete map into the new space.
+The accepted range is 100–2000 pixels. This is the map area's height, not necessarily the entire card height. Sizing applies to every orientation and both view modes. Width or height changes refit and centre the map while retaining device positions. Use Fit view when you want to fit the complete map into the new space.
 
 ## Changing a saved arrangement
 
-Changing hub, orientation, grouping or Show Home Assistant connection in the visual editor clears the previous embedded coordinates and saved viewport. Browser layouts remain separate for each orientation and grouping. After changing these settings, arrange the view and save again. See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for precedence and cross-browser behaviour.
+Changing hub, orientation, grouping or Show Home Assistant connection in the visual editor clears the previous embedded coordinates. Browser layouts remain separate for each orientation and grouping. After changing these settings, arrange the view and save again. See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-layouts) for precedence and cross-browser behaviour.

@@ -34,11 +34,11 @@ Confirm the dashboard supports editing and the card can be identified uniquely. 
 
 ## Zoom or pan resets
 
-Arrange the map, choose the desired zoom and centre, then press Save layout. Current builds save `layout_view` alongside positions; older saved layouts may contain only coordinates. In the editor, also press its Save button. If a saved view feels too close on another screen, use Fit view and save again.
+Stable 3.0.4 saves device positions but does not persist zoom and pan across reloads. Refresh preserves the current view while the map remains loaded. Use Fit view to show the complete network.
 
 ## The magnifier turns off after reopening
 
-This is expected. The magnifier is a runtime toolbar control, and its enabled state is neither saved nor copied. Lens size and magnification remain browser preferences. Remove old `magnifier` YAML entries; current saves strip them automatically.
+Enable the magnifier and press Save layout, or set `magnifier: true` in the card configuration. In the editor, finish with its Save button. Lens size and magnification remain browser preferences.
 
 ## The panel looks different or cannot save
 
