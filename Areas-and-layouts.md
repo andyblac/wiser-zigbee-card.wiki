@@ -1,6 +1,6 @@
 # Areas and layouts
 
-![Area groups retain their real connections to the Wiser hub](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30.png)
+![Area groups retain their real connections to the Wiser hub](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30-updated.png)
 
 ## Network orientation
 

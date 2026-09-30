@@ -22,7 +22,7 @@ See [Saving layouts](https://github.com/andyblac/wiser-zigbee-card/wiki/Saving-l
 
 ## Map-only view
 
-![Map-only view retaining the network and toolbar while hiding the title, counts and expandable sections](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30.png)
+![Map-only view retaining the network and toolbar while hiding the title, counts and expandable sections](https://raw.githubusercontent.com/wiki/andyblac/wiser-zigbee-card/images/map-only-2026-09-30-updated.png)
 
 Turn off **Show detailed view** or set `map_only: true` for this compact presentation. The toolbar, area groups and device interactions remain available. Tap a device to open its details in a scrollable overlay.
 
