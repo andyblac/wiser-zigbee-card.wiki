@@ -22,7 +22,7 @@ Build versions are derived from `package.json`. Successful builds that change th
 | `npm run rollup` / `npm run build` | Remove the development suffix to produce the corresponding beta or stable version |
 | `npm run build:release` | Remove beta/development suffixes to produce the final stable version |
 
-The old `.dev-build.json` counter is no longer used. These commands describe the contributor workflow; the user guides document stable 3.0.4. Check out the stable release tag when verifying documented behaviour.
+The old `.dev-build.json` counter is no longer used. These commands describe the contributor workflow; the user guides document stable 3.0.6. Check out the stable release tag when verifying documented behaviour.
 
 Every build also writes `dist/build-info.json` with the embedded version and cache-busting dashboard resource URL. Tagged release builds require the GitHub release tag to match the package version exactly.
 

@@ -1,6 +1,6 @@
 # Saving layouts
 
-Drag devices into place, optionally use **Tidy layout**, then press **Save layout**. Saving includes node positions, orientation, grouping, link-label visibility, detailed/map-only view and whether the magnifier is enabled.
+Drag devices into place, optionally use **Tidy layout**, then press **Save layout**. Saving includes node positions, the current zoom and pan, orientation, grouping, link-label visibility and detailed/map-only view.
 
 ## Editable storage dashboards
 
@@ -12,11 +12,11 @@ A save requires the card to be identified uniquely. Use a unique `layout_id` for
 
 ## Sidebar panels
 
-Save layout stores the active hub’s settings and positions in the integration configuration. These settings are shared across browsers and remain separate from dashboard cards. Saving panel settings requires an administrator.
+Save layout stores the active hub’s settings, positions and viewport in the integration configuration. These settings are shared across browsers and remain separate from dashboard cards. Saving panel settings requires an administrator. On a multi-hub panel, the selected hub remains active when saving causes Home Assistant to recreate the panel.
 
 ## Copy / Paste between cards and panels
 
-Use the toolbar’s **Copy / Paste from clipboard** menu to transfer display settings and map positions between dashboard cards and sidebar panels. Copy includes the title, theme mode, automatic refresh, detailed view, device-list visibility, link labels, link status, magnifier, orientation, area grouping, map height and node coordinates. In stable 3.0.4, Copy omits `show_home_assistant`; set that option explicitly on the destination when needed.
+Use the toolbar’s **Copy / Paste from clipboard** menu to transfer display settings and map positions between dashboard cards and sidebar panels. Copy includes the title, theme mode, automatic refresh, detailed view, device-list visibility, link labels, link status, orientation, area grouping, map height, node coordinates and viewport. Copy does not include **Show Home Assistant connection**; set that option explicitly on the destination when needed.
 
 Paste validates and saves the settings to the destination. Its hub, layout identity and dashboard placement stay unchanged. Sidebar panels retain automatic height. Save remains the last toolbar button.
 
@@ -33,7 +33,7 @@ The clipboard contains a settings fragment, not a complete card. It includes the
 
 ## Zoom and pan
 
-Stable 3.0.4 saves device positions, but does not persist zoom and pan across reloads. Refresh preserves the current view while the map is running. Use **Fit view** to bring the complete network into view.
+Save layout stores the current zoom and pan with the node positions. Copy/Paste also transfers that viewport. Automatic and manual refresh preserve the current view while the map is running. Use **Fit view** to bring the complete network into view, then save again if that is the view you want restored.
 
 ## Which positions take priority?
 

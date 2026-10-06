@@ -10,7 +10,7 @@ In the current integration, open **Wiser** in the Home Assistant sidebar and cho
 
 ## Hub selection and sizing
 
-When multiple hubs are available to the Zigbee panel, hub-name tabs select their maps. With one hub, those tabs are hidden. When hosted inside the unified Wiser panel, the card’s own menu, title and settings button are hidden to avoid duplicating the outer controls; the whole inner header is hidden for a single hub.
+When multiple hubs are available to the Zigbee panel, hub-name tabs select their maps. The selected hub remains active for the current browser-tab session, including when saving causes Home Assistant to recreate the panel. With one hub, those tabs are hidden. When hosted inside the unified Wiser panel, the card’s own menu, title and settings button are hidden to avoid duplicating the outer controls; the whole inner header is hidden for a single hub.
 
 The map uses the available width and height automatically. Fixed map height is a dashboard-card option only. The map fits the available space when loaded or resized; saved node positions are retained.
 
